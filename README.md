@@ -1,21 +1,31 @@
 # Muhammad Abdullah
 
-I study Data Science and Analytics at the University of Westminster in London and expect to graduate in 2027. I work with Python, SQL and statistical models on questions in finance and operations.
+**Data Science & Analytics · Artificial Intelligence · Finance · Technology**
 
-## Finance
+Final-year BSc (Hons) Data Science & Analytics | University of Westminster, London | 2027
 
-**UK Gilt Risk Engine** · Two portfolios matched on value and parallel DV01 moved in opposite directions when I steepened the yield curve. Repricing the cash flows showed a £21,124 difference in hypothetical gains and losses.
+I develop analytical models, intelligent systems and data-driven solutions to complex technical and commercial problems. My work integrates statistical reasoning, computational methods and applied programming, with a strong interest in finance, business and the application of emerging technologies across industries.
 
-**Aster Financial Workstation** · A local Python and SQLite desk for exploring market data, valuing options and bonds, and tracking the effect of fees on a portfolio.
+---
 
-**UK Inflation Analytics** · I compared 144 monthly CPI observations with published annual rates. Between October 2022 and December 2025 the annual rate fell from 11.1% to 3.4%, while the price index rose 11.01%.
+### Technical Domains
 
-## Decisions and data quality
+| Discipline | Core Capabilities |
+|---|---|
+| Artificial Intelligence | Machine learning, deep learning, computer vision, NLP |
+| Data Science | Statistical inference, predictive modelling, experimental design |
+| Financial & Business Analytics | Financial analysis and modelling, risk analytics, forecasting, decision science |
+| Data Engineering | Distributed computing, streaming architectures, data warehousing |
+| Cloud & Development Technologies | API development, cloud infrastructure, MLOps, automated testing |
 
-**Customer Targeting** · With 1,647 places on a call list, logistic regression captured 418 historical subscribers and a decision tree captured 403. At 823 places the two methods tied.
+### Technology Stack
 
-**UK Road Safety Data Warehouse** · I traced a 420,050-person overcount to an event total repeated on every casualty row. The SQL audit compares individual records with reported collision totals.
+`Python` `R` `SQL` `Java` `JavaScript` `NumPy` `pandas` `Scikit-learn` `OpenCV` `Apache Spark` `Delta Lake` `Microsoft Azure` `MongoDB` `Docker` `GitHub Actions`
 
-**Production Planning** · Producing 9,000 units instead of 7,800 increased expected profit by £15,600 in a demand model. The loss in the lowest demand scenario grew by £60,000. I checked 50,000 simulations against exact results.
+### Research & Development
 
-My final-year research examines how retinal image preprocessing affects model performance across datasets. I’m interested in graduate roles in analytics, finance, technology and consulting.
+Current research investigates cross-dataset generalisation in deep learning, with an emphasis on external validation, model robustness and explainability.
+
+My technical portfolio spans finance, artificial intelligence, data infrastructure, economic analysis and application development, with an emphasis on methodological rigour, empirical evaluation and reproducibility.
+
+[**Explore my portfolio ↗**](https://github.com/muabdullahuk?tab=repositories)
