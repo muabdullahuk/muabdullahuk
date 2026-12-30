@@ -4,6 +4,8 @@
 
 Final-year BSc (Hons) Data Science & Analytics | University of Westminster, London | 2027
 
+[LinkedIn](https://www.linkedin.com/in/mabdulllah)
+
 I develop analytical models, intelligent systems and data-driven solutions to complex technical and commercial problems. My work integrates statistical reasoning, computational methods and applied programming, with a strong interest in finance, business and the application of emerging technologies across industries.
 
 ---
